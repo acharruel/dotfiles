@@ -445,6 +445,8 @@ binds {
     Mod+P { spawn-sh "noctalia msg panel-toggle launcher"; }
     Mod+Shift+P { spawn-sh "noctalia msg panel-toggle session"; }
     Mod+Delete { spawn-sh "noctalia msg session lock"; }
+    Mod+E { spawn-sh "kitty sh -c yazi"; }
+    Mod+Shift+E { spawn "luciole"; }
 
     // Example volume keys mappings for PipeWire & WirePlumber.
     // The allow-when-locked=true property makes them work even when the session is locked.
@@ -605,9 +607,6 @@ binds {
     Print { screenshot; }
     Ctrl+Print { screenshot-screen; }
     Alt+Print { screenshot-window; }
-
-    // The quit action will show a confirmation dialog to avoid accidental exits.
-    Mod+Shift+E { quit; }
 
     // Powers off the monitors. To turn them back on, do any input like
     // moving the mouse or pressing any other key.
