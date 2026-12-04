@@ -1,0 +1,104 @@
+# ==============================================================================
+# Window Rules
+# ==============================================================================
+[[window_rule]]
+match.is_floating = true
+shadow = true
+
+[[window_rule]]
+match.app_id = "^org\\.wezfurlong\\.wezterm$"
+opacity = 0.95
+
+[[window_rule]]
+match.app_id = "^kitty$"
+opacity = 0.95
+blur = true
+blur_optimized = true
+
+[[window_rule]]
+match.app_id = "^(Rofi|Toplevel|dev\\.noctalia\\.Noctalia)$"
+default_floating = true
+block_capture = true
+
+[[window_rule]]
+match.title="^Bitwarden$"
+block_capture = true
+
+[[window_rule]]
+match.app_id = "^nngceckbapebfimnlniiiahkandclblb$"
+default_floating = true
+
+[[window_rule]]
+match.app_id = "^brave.*Profile.*"
+match.title = "Bitwarden"
+default_floating = true
+
+[[window_rule]]
+match.app_id = "^steam$"
+match.title = "^notificationtoasts_\\d+_desktop$"
+default_floating = true
+default_position = { x = 10, y = 10, anchor = "bottom_right" }
+
+[[window_rule]]
+match.is_cast_target = true
+border_width = 3
+border_color_focused = "#40C057FF"
+border_color_unfocused = "#40C057FF"
+
+[[window_rule]]
+match.app_id = "steam"
+default_workspace =  " "
+default_maximize = true
+
+[[window_rule]]
+match.app_id = "lutris"
+default_workspace =  " "
+default_maximize = true
+
+[[window_rule]]
+match.app_id = "heroic"
+default_workspace =  " "
+default_maximize = true
+
+[[window_rule]]
+match.app_id = "epicgameslauncher.exe"
+default_workspace =  " "
+
+[[window_rule]]
+match.app_id = "Xedebug"
+default_workspace = " "
+default_focused = false
+default_scrolling_extent = 0.5
+
+[[window_rule]]
+match.app_id="t32marm"
+default_workspace = " "
+default_focused = false
+default_scrolling_extent = 0.5
+
+[[window_rule]]
+match.app_id="Console"
+default_workspace = " "
+default_focused = false
+default_scrolling_extent = 0.5
+
+[[window_rule]]
+match.app_id="WindowObj"
+default_workspace = " "
+default_focused = false
+default_scrolling_extent = 0.67
+
+[[window_rule]]
+match.app_id="Vsim"
+default_workspace = " "
+default_focused = false
+default_scrolling_extent = 0.67
+
+# ==============================================================================
+# Layer Rules
+# ==============================================================================
+[[layer_rule]]
+match.namespace = "^noctalia-(bar-[^\"]+|notification|dock|panel|attached-panel|osd)$"
+blur = true
+blur_ignore_alpha = 0.6
+blur_optimized = false

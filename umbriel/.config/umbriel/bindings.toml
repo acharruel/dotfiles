@@ -1,0 +1,103 @@
+# ==============================================================================
+# Keybindings
+# ==============================================================================
+[keybinds]
+# Applications
+"Mod+Return" = "spawn kitty"
+"Mod+Shift+Return" = "spawn kitty sh -c 'ssh barrier'"
+"Mod+E" = "spawn kitty sh -c yazi"
+"Mod+Shift+E" = "spawn luciole"
+
+"Mod+P" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Shift+P" = "spawn noctalia msg panel-toggle session"
+"Mod+Delete" = "spawn noctalia msg session lock"
+
+# Notifications
+"Ctrl+Space" = "spawn noctalia msg notification-clear-active"
+"Mod+N" = "spawn noctalia msg panel-toggle control-center notifications"
+"Mod+Shift+N" = "spawn noctalia msg notification-dnd-toggle"
+
+# Audio & Brightness
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86AudioMicMute" = { action = "spawn noctalia msg mic-mute", allow_when_locked = true }
+
+"Alt+Page_Down" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"Alt+End" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+
+"Alt+Insert" = { action = "spawn noctalia msg media previous", allow_when_locked = true, repeat = false }
+"Alt+Page_Up" = { action = "spawn noctalia msg media next", allow_when_locked = true, repeat = false }
+"Alt+Home" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# Screenshots
+"Print" = "spawn noctalia msg screenshot-region"
+
+# Window & Column Navigation / Movement
+"Mod+Shift+K" = "window-close"
+
+"Mod+Left" = "window-focus-left"
+"Mod+Right" = "window-focus-right"
+"Mod+Down" = "window-focus-down"
+"Mod+Up" = "window-focus-up"
+"Mod+Home" = "column-focus-first"
+"Mod+End" = "column-focus-last"
+
+"Mod+Ctrl+Left" = "column-move-left"
+"Mod+Ctrl+Right" = "column-move-right"
+"Mod+Ctrl+Down" = "window-move-down"
+"Mod+Ctrl+Up" = "window-move-up"
+
+"Mod+C" = "column-center"
+"Mod+V" = "window-toggle-floating"
+"Mod+Z" = "column-toggle-tabbed"
+
+"Mod+WheelLeft" = "window-focus-left"
+"Mod+WheelRight" = "window-focus-right"
+
+"Mod+F" = "window-toggle-maximize"
+"Mod+Shift+F" = "window-toggle-fullscreen"
+"Mod+R" = "window-cycle-primary-extent"
+
+# Workspaces & Monitors
+"Mod+Page_Up" = "workspace-previous"
+"Mod+Page_Down" = "workspace-next"
+"Mod+Ctrl+Page_Down" = "column-move-to-workspace-next"
+"Mod+Ctrl+Page_Up" = "column-move-to-workspace-previous"
+"Mod+Shift+Page_Down" = "workspace-move-down"
+"Mod+Shift+Page_Up" = "workspace-move-up"
+"Mod+Tab" = "workspace-focus-last"
+
+"Mod+Shift+Left" = "output-focus-left"
+"Mod+Shift+Right" = "output-focus-right"
+"Mod+Shift+Down" = "output-focus-down"
+"Mod+Shift+Up" = "output-focus-up"
+"Mod+Shift+Ctrl+Left" = "column-move-to-output-left"
+"Mod+Shift+Ctrl+Right" = "column-move-to-output-right"
+"Mod+Shift+Ctrl+Down" = "column-move-to-output-down"
+"Mod+Shift+Ctrl+Up" = "column-move-to-output-up"
+
+"Mod+WheelUp" = "workspace-previous"
+"Mod+WheelDown" = "workspace-next"
+
+"Mod+O" = { action = "overview-toggle", repeat = false }
+
+# Scratchpad
+"Mod+Shift+Space" = "window-move-to-scratchpad"
+"Mod+Space" = "scratchpad-toggle"
+"Mod+Ctrl+Space" = "window-restore-from-scratchpad"
+"Mod+S" = "scratchpad-window-cycle"
+"Mod+Ctrl+S" = "scratchpad-window-cycle-previous"
+
+# Tabs
+"Mod+Comma" = "window-consume-from-right"
+"Mod+Shift+Comma" = "window-consume-or-expel-right"
+
+# Noctalia
+"Alt+Tab" = "spawn noctalia msg window-switcher hold output"

@@ -1,0 +1,209 @@
+[include]
+files = [
+    "/usr/share/umbriel/effects/animation/reveal/effect.toml",
+    "/usr/share/umbriel/effects/animation/squash/effect.toml",
+
+    "bindings.toml",
+    "colors.toml",
+    "rules.toml",
+]
+
+# ==============================================================================
+# General & Autostart
+# ==============================================================================
+[general]
+autostart = [
+    "dbus-update-activation-environment --all",
+    "wpctl set-mute @DEFAULT_SOURCE@ 1",
+    "noctalia",
+    "brave-browser --profile-directory=Default",
+    "brave-browser --profile-directory='Profile 1'",
+]
+
+# ==============================================================================
+# Input & Cursor
+# ==============================================================================
+[input]
+middle_click_paste = true
+
+[input.keyboard]
+layout = "fr(latin9)"
+numlock_toggle = true
+
+[input.touchpad]
+tap = true
+natural_scroll = false
+disable_while_typing = true
+
+[input.focus]
+follows_mouse = "sloppy"
+hover_raises = false
+follows_mouse_max_scroll = 0.4
+
+[input.cursor]
+theme = "DMZ-White"
+size = 24
+hardware_cursor = true
+follows_focus = false
+hide_when_typing = true
+hide_on_touch = true
+
+# ==============================================================================
+# Workspaces & Outputs
+# ==============================================================================
+[[workspace]]
+name = " "
+output = "HDMI-A-2"
+
+[[workspace]]
+name = " "
+output = "HDMI-A-2"
+
+[workspaces]
+back_and_forth = true
+empty_above = false
+
+# ==============================================================================
+# Overview
+# ==============================================================================
+[overview]
+zoom = 0.5
+scroll_factor_horizontal = 1.0
+scroll_factor_vertical = 1.0
+background_blur = true
+workspace_wallpaper = true
+shortcuts = false
+
+[hot_corners.top_left]
+enabled = true
+delay_ms = 500
+action = "overview-open"
+
+# ==============================================================================
+# Appearance & Animation
+# ==============================================================================
+[appearance]
+prefer_no_csd = true
+border_width = 2
+corner_radius = 4
+drag_opacity = 0.75
+
+[appearance.blur]
+enabled = true
+optimized = true
+
+[appearance.tab_bar]
+style = "indicator"
+position = "left"
+height = 5
+tab_gap = 2
+gap = 2
+corner_radius = -1
+visible = true
+hide_when_single = false
+max_tabs = 0
+overflow = "scroll"
+
+[appearance.title_bar]
+mode = "negotiated"
+
+[appearance.shadow]
+enabled = false
+softness = 10
+offset_x = 2
+offset_y = 2
+
+[animation]
+enabled = true
+duration_ms = 250
+curve = "easeout"
+
+[animation.windows_in]
+enabled = true
+curve = "spring:1,900"
+style = "popin"
+scale = 0.5
+
+[animation.windows_out]
+enabled = true
+curve = "spring:1,1400"
+style = "popin"
+scale = 0.8
+
+[animation.windows_move]
+# enabled = true
+# curve = "spring:1,800"
+effect = "squash"
+
+[animation.windows_resize]
+enabled = true
+curve = "spring:1,900"
+
+[animation.windows_opacity]
+# enabled = true
+# curve = "spring:1,900"
+enabled = true
+duration_ms = 200
+curve = "easeinoutcubic"
+
+[animation.workspaces]
+style = "slide"
+enabled = true
+curve = "spring:1,800"
+
+[animation.overview]
+enabled = true
+curve = "spring:1,800"
+workspace_curve = "spring:1,1000"
+
+[animation.scratchpad]
+enabled = true
+curve = "spring:1,800"
+dim = 0.8
+blur = false
+
+[animation.dialogs]
+enabled = true
+dim = 0.3
+
+[animation.border]
+enabled = true
+curve = "spring:1,900"
+
+[animation.dim_unfocused]
+enabled = false
+dim = 0.0
+
+[animation.layers]
+enabled = false
+
+[animation.windows_drag]
+physics = true
+stiffness = 36.0
+damping = 6.5
+coupling = 100.0
+pointer_response = 2.0
+max_displacement_px = 200.0
+settle_after_pause_s = 0.25
+
+[effects]
+
+# ==============================================================================
+# Scrolling Layout
+# ==============================================================================
+[layout]
+mode = "scrolling"
+gap = 5
+extent_presets = [0.33333, 0.5, 0.66667]
+
+[layout.scrolling]
+default_extent_fraction = 0.5
+center_focused = "never"
+center_underfull_strip = true
+
+[layout.tabs]
+default_display = "normal"
+new_tab_position = "end"
+wrap_focus = true
+scroll_switches_tabs = true
+middle_click_closes = false
