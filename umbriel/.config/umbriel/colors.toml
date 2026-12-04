@@ -1,0 +1,76 @@
+# Catppuccin Frappé for umbriel
+# Palette: https://catppuccin.com/palette (Frappé)
+#
+# Rosewater 	#f2d5cf
+# Flamingo 	#eebebe
+# Pink 		#f4b8e4
+# Mauve 	#ca9ee6
+# Red 		#e78284
+# Maroon 	#ea999c
+# Peach 	#ef9f76
+# Yellow 	#e5c890
+# Green 	#a6d189
+# Teal 		#81c8be
+# Sky 		#99d1db
+# Sapphire 	#85c1dc
+# Blue 		#8caaee
+# Lavender 	#babbf1
+# Text 		#c6d0f5
+# Subtext 1 	#b5bfe2
+# Subtext 0 	#a5adce
+# Overlay 2 	#949cbb
+# Overlay 1 	#838ba7
+# Overlay 0 	#737994
+# Surface 2 	#626880
+# Surface 1 	#51576d
+# Surface 0 	#414559
+# Base 		#303446
+# Mantle 	#292c3c
+# Crust 	#232634
+
+[colors]
+background       = "#303446ff"  # base
+text_primary     = "#c6d0f5ff"  # text
+text_muted       = "#a5adceff"  # subtext0
+accent_primary   = "#babbf1ff"  # lavender
+accent_secondary = "#8caaeeff"  # blue
+warning          = "#e5c890ff"  # yellow
+error            = "#e78284ff"  # red
+insert_hint      = "#99d1db80"  # sky, 50% alpha
+backdrop         = "#232634ff"  # crust
+shadow           = "#2326347f"  # crust, 50% alpha
+
+[colors.border]
+focused   = "#babbf1ff"  # lavender
+unfocused = "#414559ff"  # surface0
+outer     = "#292c3cff"  # mantle
+
+[colors.overview]
+background_tint      = "#23263430"  # crust, low alpha
+workspace_background = "#23263444"  # crust, low alpha
+badge                = "#8caaeeff"  # blue
+
+[colors.tab_bar]
+background            = "#292c3cff"  # mantle
+text                  = "#a5adceff"  # subtext0
+active                = "#babbf1ff"  # lavender
+active_text           = "#303446ff"  # base
+active_unfocused      = "#414559ff"  # surface0
+active_unfocused_text = "#c6d0f5ff"  # text
+urgent                = "#e78284ff"  # red
+urgent_text           = "#303446ff"  # base
+
+[colors.title_bar]
+background            = "#414559ff"  # surface0
+background_unfocused  = "#292c3cff"  # mantle
+text                  = "#c6d0f5ff"  # text
+text_unfocused        = "#a5adceff"  # subtext0
+close                 = "#e78284ff"  # red
+close_glyph           = "#303446ff"  # base
+close_glyph_hover     = "#303446ff"  # base
+maximize              = "#8caaeeff"  # blue
+maximize_glyph        = "#303446ff"  # base
+maximize_glyph_hover  = "#303446ff"  # base
+minimize              = "#e5c890ff"  # yellow
+minimize_glyph        = "#303446ff"  # base
+minimize_glyph_hover  = "#303446ff"  # base
