@@ -210,3 +210,10 @@ new_tab_position = "end"
 wrap_focus = true
 scroll_switches_tabs = true
 middle_click_closes = false
+
+# ==============================================================================
+# Hardware Events
+# ==============================================================================
+[events]
+lid_close = "umbriel msg output-disable eDP-1"
+lid_open  = "umbriel msg output-enable eDP-1"
