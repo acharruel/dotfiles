@@ -88,6 +88,8 @@
 
 "Mod+O" = { action = "overview-toggle", repeat = false }
 
+"Mod+MouseMiddle" = "layout-scroll-drag"
+
 # Scratchpad
 "Mod+Shift+Space" = "window-move-to-scratchpad"
 "Mod+Space" = "scratchpad-toggle"

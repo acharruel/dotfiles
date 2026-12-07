@@ -32,6 +32,7 @@ default_focused = true
 [[window_rule]]
 match.app_id = "^brave-browser.*"
 default_maximize = true
+default_workspace = " "
 
 [[window_rule]]
 match.app_id = "^brave.*Profile.*"

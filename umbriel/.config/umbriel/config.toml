@@ -17,6 +17,7 @@ autostart = [
     "wpctl set-mute @DEFAULT_SOURCE@ 1",
     "brave-browser --profile-directory='Profile 1'",
 ]
+show_cheatsheet =false
 
 # ==============================================================================
 # Input & Cursor
@@ -167,7 +168,7 @@ blur = false
 
 [animation.dialogs]
 enabled = true
-dim = 0.3
+dim = 0.1
 
 [animation.border]
 enabled = true
@@ -175,7 +176,7 @@ curve = "spring:1,900"
 
 [animation.dim_unfocused]
 enabled = false
-dim = 0.0
+dim = 0.1
 
 [animation.layers]
 enabled = false
