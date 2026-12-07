@@ -6,6 +6,8 @@ files = [
     "bindings.toml",
     "colors.toml",
     "rules.toml",
+
+    "nx-config.toml",
 ]
 
 # ==============================================================================
@@ -15,6 +17,7 @@ files = [
 autostart = [
     "noctalia",
     "wpctl set-mute @DEFAULT_SOURCE@ 1",
+    "brave-browser --profile-directory='Default'",
     "brave-browser --profile-directory='Profile 1'",
 ]
 show_cheatsheet =false
@@ -53,15 +56,6 @@ hide_on_touch = true
 [output.eDP-1]
 scale = 1.4
 focus_at_startup = true
-
-[[workspace]]
-name = " "
-
-[[workspace]]
-name = " "
-
-[[workspace]]
-name = " "
 
 [workspaces]
 back_and_forth = true

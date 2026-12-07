@@ -1,0 +1,81 @@
+# ==============================================================================
+# Workspaces & Outputs
+# ==============================================================================
+[output.HDMI-A-2]
+mode = "1920x1080"
+position = [0, 0]
+focus_at_startup = true
+workspaces = [" ", "󱔘 ", " ", " "]
+
+[output.HDMI-A-1]
+mode = "1920x1080"
+position = [1920, 0]
+
+# ==============================================================================
+# Window Rules
+# ==============================================================================
+[[window_rule]]
+match.app_id="XTerm"
+default_focused = false
+default_workspace = " "
+default_scrolling_extent = 0.25
+
+[[window_rule]]
+match.app_id="Xedebug"
+default_focused = false
+default_workspace = " "
+default_scrolling_extent = 0.5
+title_bar = "on"
+
+[[window_rule]]
+match.app_id="Console"
+default_focused = false
+default_workspace = " "
+default_scrolling_extent  =0.5
+title_bar = "on"
+
+[[window_rule]]
+match.app_id="WaveWindow"
+default_focused = false
+default_workspace = " "
+default_scrolling_extent  =1.0
+title_bar = "on"
+
+[[window_rule]]
+match.app_id="WindowObj"
+default_focused = false
+default_workspace = " "
+default_scrolling_extent = 0.667
+title_bar = "on"
+
+[[window_rule]]
+match.app_id="Vsim"
+default_focused = false
+default_workspace = " "
+default_scrolling_extent = 0.667
+title_bar = "on"
+
+[[window_rule]]
+match.app_id="t32marm"
+default_workspace = " "
+default_scrolling_extent = 0.667
+title_bar = "on"
+
+[[window_rule]]
+match.app_id="t32marm"
+match.title="^TRACE32 PowerView.*"
+default_workspace = " "
+default_scrolling_extent = 0.6667
+title_bar = "on"
+
+[[window_rule]]
+match.app_id="Menu"
+match.title="menu"
+default_scrolling_extent = 0.3333
+title_bar = "on"
+
+[[window_rule]]
+match.app_id="Toplevel"
+default_floating = true
+title_bar = "on"
+

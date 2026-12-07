@@ -4,7 +4,7 @@
 [keybinds]
 # Applications
 "Mod+Return" = "spawn kitty"
-"Mod+Shift+Return" = "spawn kitty sh -c 'ssh futon.lan'"
+"Mod+Shift+Return" = "spawn kitty sh -c 'ssh barrier'"
 "Mod+E" = "spawn kitty sh -c yazi"
 "Mod+Shift+E" = "spawn luciole"
 
