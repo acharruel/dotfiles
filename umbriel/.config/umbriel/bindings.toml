@@ -44,8 +44,8 @@
 
 "Mod+Left" = "window-focus-left"
 "Mod+Right" = "window-focus-right"
-"Mod+Down" = "window-focus-down"
-"Mod+Up" = "window-focus-up"
+"Mod+Down" = "spawn umbriel msg window-focus-down && umbriel msg column-focus-tab-next"
+"Mod+Up" = "spawn umbriel msg window-focus-up && umbriel msg column-focus-tab-previous"
 "Mod+Home" = "column-focus-first"
 "Mod+End" = "column-focus-last"
 
