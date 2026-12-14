@@ -1,0 +1,11 @@
+schema_version = 1
+
+[browser]
+always_show_full_path = true
+background_opacity = 0.95
+color_scheme = "light"
+corner_radius_scale = 0.5
+miller_column_width = 480
+show_view_switch = false
+terminal_command = "kitty"
+view_mode = "miller"
