@@ -1,22 +1,43 @@
+###########################################################
+#
+# Common Logs
+#
+###########################################################
+
+# Special custom debug pattern
 [[regexes]]
 regex = '(.*) >>> (.*)'
 style = { fg = "red", bold = true }
 
+# Standard keywords
 [[keywords]]
 words = ['INFO', 'info']
 style = { fg = "green" }
 
 [[keywords]]
-words = ['WARNING', 'warning']
+words = ['WARNING', 'warning', 'WARN', 'WRN']
 style = { fg = "yellow" }
 
 [[keywords]]
-words = ['ERROR', 'error']
+words = ['ERROR', 'error', 'ERR']
 style = { fg = "red" }
 
+# [[regexes]]
+# regex = '\[(.*)\]'
+# style = { fg = "bright_white" }
+
+###########################################################
+#
+# PCIe on Palladium Logs
+#
+###########################################################
 [[keywords]]
 words = ['offset', 'Offset', 'OFFSET']
 style = { fg = "blue" }
+
+[[keywords]]
+words = ['DEBUG', 'Debug', 'DBG']
+style = { fg = "bright_white" }
 
 [[keywords]]
 words = ['CfgWr0', 'CfgRd0', 'MemRd', 'MemWr']
@@ -34,6 +55,19 @@ style = { fg = "red", bold = true }
 words = ['IO_PORT']
 style = { bold = true }
 
+###########################################################
+#
+# ROM Functional Tests Logs
+#
+###########################################################
+[[keywords]]
+words = ['PASSED']
+style = { fg = "green", bold = true }
+
+[[keywords]]
+words = ['FAILED']
+style = { fg = "red", bold = true }
+
 [[regexes]]
-regex = '\[(.*)\]'
-style = { fg = "bright_white" }
+regex = '\*\*\*(.*)\*\*\*'
+style = { fg = "yellow" }
